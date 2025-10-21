@@ -1,0 +1,23 @@
+token type{
+    number
+    plus
+    minus
+    star
+    slash
+    left_parent
+    right_parent
+    semicolon
+    EOF
+    }
+
+number->[0-9]+()
+no natural number and point
+
+input -> "0.421 + 24"
+primary operation
+    Is_at_end()
+    advance()
+    peek(offset=0)//look a head
+
+BNT
+LLNT
